@@ -1,6 +1,6 @@
 # SeedRank - Automated Keyword Research Pipeline
 
-A Python pipeline that takes one seed keyword, collects related keywords from Google, Bing and YouTube autosuggest plus Gemini, scores them with a heuristic, clusters them, and saves the results to CSV. A separate n8n workflow (run locally) can upload the latest CSV to Google Sheets and send an email.
+A Python pipeline that takes one seed keyword, collects related keywords from Google, Bing and YouTube plus Gemini, scores them with a heuristic, clusters them, and saves the results to CSV. A separate n8n workflow (run locally) can upload the latest CSV to Google Sheets and send an email.
 
 ---
 
