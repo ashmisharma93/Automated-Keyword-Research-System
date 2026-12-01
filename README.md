@@ -172,7 +172,7 @@ n8n/
 
 ---
 
-## Optional: n8n workflow (local)
+## n8n workflow (local)
 
 ![n8n workflow](n8n/screenshots/workflow_ss.png)
 
@@ -183,7 +183,7 @@ Schedule Trigger → Wait → Read/Write Files from Disk → Extract from File
 
 Example email output:
 
-![n8n email output](n8n/screenshots/n8n_email_output.png)
+![n8n email output](n8n/screenshots/n8n-email-output.png)
 
 What it does: on a schedule, reads `data/processed/clustered_keywords.csv` from disk, parses it, appends every row to the `Keyword_Clusters` Google Sheet, and sends one email (the `Limit` node reduces the rows to a single item so only one email goes out).
 
